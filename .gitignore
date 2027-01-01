@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+git_repo/
+lore_git/
+lore_small/
+data/
+reports/
